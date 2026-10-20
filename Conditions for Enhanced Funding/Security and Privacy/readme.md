@@ -27,7 +27,7 @@ All federal and state agencies and their contractors must comply with various fe
 - [Cybersecurity Act of 2015 (CSA), Section 405(d)](https://405d.hhs.gov/)
 - [Health Insurance Portability and Accountability Act (HIPAA)](https://www.congress.gov/104/plaws/publ191/PLAW-104publ191.pdf)
 - [Health Information Technology for Economic and Clinical Health (HITECH Act)](https://www.hhs.gov/hipaa/for-professionals/special-topics/hitech-act-enforcement-interim-final-rule/index.html)
-- [The ACA and implementing HHS Regulations](https://www.govinfo.gov/content/pkg/PLAW-111publ148/pdf/PLAW-111publ148.pdf)
+- [The ACA and Implementing HHS Regulations](https://www.govinfo.gov/content/pkg/PLAW-111publ148/pdf/PLAW-111publ148.pdf)
 - [45 CFR § 164.308](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308)
 - [45 CFR § 155.260](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-155/subpart-C/section-155.260)
 - [45 CFR § 155.280](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-155/subpart-C/section-155.280)
