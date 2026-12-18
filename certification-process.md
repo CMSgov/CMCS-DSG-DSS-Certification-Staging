@@ -40,7 +40,7 @@ For systems receiving enhanced maintenance and operations funding, operational m
 
 Routine maintenance should not be treated as a blanket exemption from system-level reporting. Work with your CMS MES State Officer to distinguish whether an activity needs its own outcomes or certification from the ongoing reporting obligations for the system it supports.
 
-Use the [current CMS MES templates](/Templates) when preparing submissions.
+Use the [current CMS MES templates](/Templates/) when preparing submissions.
 
 
 ## How Outcomes and Metrics Support Certification
